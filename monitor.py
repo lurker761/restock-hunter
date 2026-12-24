@@ -25,23 +25,26 @@ def fetch(url):
         return r.read().decode("utf-8", errors="ignore")
 
 def classify(html, product):
-    # Basic heuristic only. Product pages that render stock with JavaScript
-    # may need a store-specific detector or a manually configured selector.
-    body = re.sub(r"<script\\b.*?</script>|<style\\b.*?</style>", " ", html,
-                  flags=re.I | re.S)
+    body = re.sub(
+        r"<script\b.*?</script>|<style\b.*?</style>",
+        " ", html, flags=re.I | re.S
+    )
     body = re.sub(r"<[^>]+>", " ", body)
-    body = re.sub(r"\\s+", " ", body).lower()
+    body = re.sub(r"\s+", " ", body).lower()
+
     out_terms = [x.lower() for x in product.get("out_of_stock_text", [])]
     in_terms = [x.lower() for x in product.get("in_stock_text", [])]
+
     out_hits = [x for x in out_terms if x in body]
     in_hits = [x for x in in_terms if x in body]
+
     if out_hits and not in_hits:
         return "out_of_stock", out_hits
     if in_hits and not out_hits:
         return "in_stock", in_hits
     if in_hits and out_hits:
-        # Conflicting page-wide text is ambiguous; do not trigger a false alarm.
         return "unknown", in_hits + out_hits
+
     return "unknown", []
 
 def notify(message, url):
