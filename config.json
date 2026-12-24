@@ -2,7 +2,7 @@
   "check_interval_minutes": 5,
   "request_timeout_seconds": 20,
   "user_agent": "Mozilla/5.0 (compatible; RestockHunter/1.0; personal stock checker)",
-  "notify_on_first_check": false,
+  "notify_on_first_check": true,
   "products": [
     {
       "name": "Swiss Beauty Harry Potter Spellbinding Tinted Gloss",
