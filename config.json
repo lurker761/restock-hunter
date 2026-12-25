@@ -11,19 +11,19 @@
   "variant_id": 51512039735611,
   "url": "https://swissbeauty.in/products/spellbinding-tinted-gloss",
   "enabled": true
-}{
+}, {
   "name": "Swiss Beauty - Bombarda Toffee Brown",
   "store": "swissbeauty",
   "variant_id": 51512039702843,
   "url": "https://swissbeauty.in/products/spellbinding-tinted-gloss",
   "enabled": true
-}{
+},{
   "name": "Swiss Beauty - Incendio Cherry Red",
   "store": "swissbeauty",
   "variant_id": 51512039670075,
   "url": "https://swissbeauty.in/products/spellbinding-tinted-gloss",
   "enabled": true
-}
+}, 
     {
       "name": "Nykaa - Incendio Cherry Red",
       "store": "nykaa",
