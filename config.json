@@ -1,56 +1,71 @@
+
 {
   "check_interval_minutes": 5,
-  "request_timeout_seconds": 20,
-  "user_agent": "Mozilla/5.0 (compatible; RestockHunter/1.0; personal stock checker)",
+  "request_timeout_seconds": 25,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
   "notify_on_first_check": true,
   "products": [
     {
-      "name": "Swiss Beauty Harry Potter Spellbinding Tinted Gloss",
+      "name": "Swiss Beauty - Incendio Cherry Red",
       "store": "swissbeauty",
+      "shade": "Incendio Cherry Red",
       "url": "https://swissbeauty.in/products/spellbinding-tinted-gloss",
-      "in_stock_text": [
-        "add to cart",
-        "buy it now",
-        "in stock"
-      ],
-      "out_of_stock_text": [
-        "sold out",
-        "out of stock",
-        "notify me"
-      ],
+      "in_stock_text": ["add to cart", "buy it now", "in stock"],
+      "out_of_stock_text": ["sold out", "out of stock", "notify me"],
       "enabled": true
     },
     {
-      "name": "Nykaa - Swiss Beauty Harry Potter Spellbinding Tinted Gloss",
+      "name": "Swiss Beauty - Bombarda Toffee Brown",
+      "store": "swissbeauty",
+      "shade": "Bombarda Toffee Brown",
+      "url": "https://swissbeauty.in/products/spellbinding-tinted-gloss?variant=51512039702843",
+      "in_stock_text": ["add to cart", "buy it now", "in stock"],
+      "out_of_stock_text": ["sold out", "out of stock", "notify me"],
+      "enabled": true
+    },
+    {
+      "name": "Swiss Beauty - Confringo Berry Pink",
+      "store": "swissbeauty",
+      "shade": "Confringo Berry Pink",
+      "url": "https://swissbeauty.in/products/spellbinding-tinted-gloss?variant=51512039735611",
+      "in_stock_text": ["add to cart", "buy it now", "in stock"],
+      "out_of_stock_text": ["sold out", "out of stock", "notify me"],
+      "enabled": true
+    },
+    {
+      "name": "Nykaa - Incendio Cherry Red",
       "store": "nykaa",
-      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/",
-      "in_stock_text": [
-        "add to bag",
-        "add to cart",
-        "buy now",
-        "in stock"
-      ],
-      "out_of_stock_text": [
-        "out of stock",
-        "sold out",
-        "notify me"
-      ],
+      "shade": "Incendio Cherry Red",
+      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/p/28704394?skuId=28704384",
+      "in_stock_text": ["add to bag", "add to cart", "buy now", "in stock"],
+      "out_of_stock_text": ["out of stock", "sold out", "notify me"],
       "enabled": true
     },
     {
-      "name": "Flipkart - Swiss Beauty Harry Potter Tinted Gloss",
+      "name": "Nykaa - Bombarda Toffee Brown",
+      "store": "nykaa",
+      "shade": "Bombarda Toffee Brown",
+      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/p/28704394?skuId=28704385",
+      "in_stock_text": ["add to bag", "add to cart", "buy now", "in stock"],
+      "out_of_stock_text": ["out of stock", "sold out", "notify me"],
+      "enabled": true
+    },
+    {
+      "name": "Nykaa - Confringo Berry Pink",
+      "store": "nykaa",
+      "shade": "Confringo Berry Pink",
+      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/p/28704394?skuId=28704386",
+      "in_stock_text": ["add to bag", "add to cart", "buy now", "in stock"],
+      "out_of_stock_text": ["out of stock", "sold out", "notify me"],
+      "enabled": true
+    },
+    {
+      "name": "Flipkart - Confringo Berry Pink",
       "store": "flipkart",
-      "url": "https://www.flipkart.com/swiss-beauty-harry-potter-tinted-gloss-sheer-tint-vitamin-e-hydrating-long-wear-shine",
-      "in_stock_text": [
-        "add to cart",
-        "buy now",
-        "in stock"
-      ],
-      "out_of_stock_text": [
-        "sold out",
-        "currently unavailable",
-        "out of stock"
-      ],
+      "shade": "Confringo Berry Pink",
+      "url": "https://1.www.flipkart.com/swiss-beauty-harry-potter-tinted-gloss-sheer-tint-vitamin-e-hydrating-long-wear-shine/p/itm538095f10bf00?ov_redirect=true",
+      "in_stock_text": ["add to cart", "buy now", "in stock"],
+      "out_of_stock_text": ["sold out", "currently unavailable", "out of stock"],
       "enabled": true
     }
   ]
