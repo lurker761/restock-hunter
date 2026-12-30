@@ -1,0 +1,22 @@
+{
+  "check_interval_minutes": 2,
+  "request_timeout_seconds": 20,
+  "notify_on_first_check": true,
+  "products": [
+    {
+      "name": "Incendio Cherry Red",
+      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/p/28704394?skuId=28704384",
+      "enabled": true
+    },
+    {
+      "name": "Bombarda Toffee Brown",
+      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/p/28704394?skuId=28704385",
+      "enabled": true
+    },
+    {
+      "name": "Confringo Berry Pink",
+      "url": "https://www.nykaa.com/swiss-beauty-harry-potter-spellbinding-tinted-gloss/p/28704394?skuId=28704386",
+      "enabled": true
+    }
+  ]
+}
